@@ -7,8 +7,8 @@
     A closure is a function that retains access to the local variables of its parent scope even after
     the parent function has completed execution.
 
-    The Logger function in this script uses GetNewClosure() to create a scriptblock that "captures" variables
-    from its parent scope (like $LogFile, $Headers, etc.) so they remain available when the returned scriptblock
+    The Logger function in this script uses GetNewClosure() to create a script block that "captures" variables
+    from its parent scope (like $LogFile, $Headers, etc.) so they remain available when the returned script block
     is executed elsewhere. This allows for creating customized logging functions with pre-configured settings.
 
 .PARAMETER LogName
@@ -44,7 +44,7 @@
     pre-configure some behavior but retain flexibility in how the generated functions are used.
 
     Without GetNewClosure(), the variables defined in the parent scope ($logFile, $Headers, etc.)
-    would be lost when the returned scriptblock is executed, resulting in undefined variables.
+    would be lost when the returned script block is executed, resulting in undefined variables.
 #>
 
 $Main = {
