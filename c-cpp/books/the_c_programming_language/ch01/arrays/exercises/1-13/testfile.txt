@@ -17,3 +17,5 @@ He said, "I'll meet you at gate B-14 @ 8:30 a.m." – don’t be late!
 To-do: 1) Write report; 2) Email @team; 3) Deploy v2.1.0 -> PROD
 
 SELECT * FROM users WHERE email LIKE '%@example.com' AND active=1;
+
+~$ whois example.com
