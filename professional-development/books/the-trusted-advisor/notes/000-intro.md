@@ -2,9 +2,9 @@
 
 ## Big Ideas
 
-- 
-- 
-- 
+-
+-
+-
 
 ## Key Concepts
 
@@ -18,23 +18,23 @@
 
 _Key people, case studies, or examples mentioned:_
 
-- 
-- 
+-
+-
 
 ## Timeline
 
 _Important milestones or sequence of ideas:_
 
-- 
-- 
+-
+-
 
 ## Questions
 
-- 
-- 
-- 
+-
+-
+-
 
 ## To Explore Further
 
-- 
-- 
+-
+-
