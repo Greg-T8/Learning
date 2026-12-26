@@ -2,11 +2,8 @@
 
 **Objective:** Build hands-on proficiency with **Azure VMware Solution (AVS)**, covering the full private-cloud lifecycle — deployment, vCenter and NSX-T operations, connectivity, workload migration with HCX, and monitoring.
 
-- **Shared Study Log:** [Session-by-session study notes and time](../StudyLog.md)
-- **Applied Skills Catalog:** [Status, metrics, and repository](../README.md)
-- **Current Repository:** [LearningAVS](https://github.com/Greg-T8/LearningAVS)
-
-> **Legacy content:** This directory is retained until its remaining content is verified against the standalone repository and retired.
+- **Shared Study Log:** [Session-by-session study notes and time](https://github.com/Greg-T8/LearningAzure/blob/main/applied-skills/StudyLog.md)
+- **Applied Skills Catalog:** [Status, metrics, and repository](https://github.com/Greg-T8/LearningAzure/blob/main/applied-skills/README.md)
 
 - **Notes:** [Silent Packet Death in Azure VMware Solution](./topics/Networking_-_Silent_Packet_Death_in_Azure_VMware_Solution/archive/Networking_-_Silent_Packet_Death_in_Azure_VMware_Solution_notes.md)
 

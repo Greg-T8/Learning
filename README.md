@@ -23,6 +23,7 @@ My Azure certification study has its own repository: [LearningAzure](https://git
 |---|---|
 | [Terraform](./terraform/README.md) | *Terraform in Action* (Winkler) |
 | [AWS](./aws/README.md) | *AWS for Solution Architects* |
+| [Azure VMware Solution](./avs/README.md) | Topic notes and labs on architecture, networking, security, storage, and migration |
 | [Microsoft Fabric](./fabric/README.md) | Microsoft Learn learning paths |
 
 ## Security
