@@ -520,7 +520,7 @@ int main()
     }
 }
 ```
-[`echo_input.c`](/books/the_c_programming_language/ch01/word_counting/ex1-12/echo_input.c)
+[`echo_input.c`](/c-cpp/books/the_c_programming_language/ch01/word_counting/ex1-12/echo_input.c)
 
 <img src="images/1747906023996.png" alt="alt text" width="550px">
 

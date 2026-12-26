@@ -129,7 +129,7 @@ The term **type** is often confused with **class**. In C#, every type can be cla
 
 The C# language only has a few keywords for types, and the C# language does not define any types. Rather, the .NET platform provides thousands of types to C#, including `System.Int32`, which is the C# keyword alias that `int` maps to.
 
-The program [Types](./ch02/Types/Program.cs) reveals the extent of the C# vocabulary by showing the number of types available in the namespaces imported from the `.csproj` file.
+The program [Types](./code/Types/Program.cs) reveals the extent of the C# vocabulary by showing the number of types available in the namespaces imported from the `.csproj` file.
 
 <img src='../images/20250417044503.png' width='400'/>
 
@@ -562,18 +562,18 @@ Console.WriteLine($"The length of something is {something.Length}.");
 Console.WriteLine($"The type of something is {something.GetType()}.");
 ```
 **Output**:  
-<img src='./images/1746606637094.png' width='500'/><br>
+<img src='../images/1746606637094.png' width='500'/><br>
 
 In commenting out the statement assigning `something` to a string, the program would throw a runtime exception because `something` is not a string; it is now an `int`:
 
-<img src='./images/1746606817720.png' width='850'/></br>
+<img src='../images/1746606817720.png' width='850'/></br>
 
 When commenting out the statements that assign `something` to a string and an `int`, leaving the assignment to an array of `int` values, the program runs because the array has a `Length` property:
 
-<img src='./images/1746607027998.png' width='650'/></br>
+<img src='../images/1746607027998.png' width='650'/></br>
 
 **Output:**  
-<img src='./images/1746607064140.png' width='450'/></br>
+<img src='../images/1746607064140.png' width='450'/></br>
 
 One limitation of `dynamic` is that code editors cannot show Intellisense to help you write the code. This is because the compiler does not know what type of object is stored in the `dynamic` variable until runtime. Instead, the CLR (Common Language Runtime) checks for the member at runtime and throws an exception if it is missing.
 
@@ -1213,7 +1213,7 @@ WriteLine(string.Format(headerFormat, "float", sizeof(float), float.MinValue, fl
 WriteLine(string.Format(headerFormat, "double", sizeof(double), double.MinValue, double.MaxValue));
 WriteLine(string.Format(headerFormat, "decimal", sizeof(decimal), decimal.MinValue, decimal.MaxValue));
 ```
-[File `Program.cs`](./ch02/Exercises/Ex1/Program.cs)
+[File `Program.cs`](./code/Exercises/Ex1/Program.cs)
 
 **Note:** In the `.csproj` file, I added two items, one for unsafe code and the other for a static import of the `System.Console` class:
 

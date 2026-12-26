@@ -712,8 +712,8 @@ A package-level doc comment should be placed immediately before the package decl
 
 **Exercise 2.1:** Add types, constants, and functions to tempconv for processing temperatures in the Kelvin scale, where zero Kelvin is −273.15°C and a difference of 1K has the same magnitude as 1°C.
 
-- [tempconv/tempconv.go](ch02/2.6/tempconv/tempconv.go)
-- [tempconv/conv.go](ch02/2.6/tempconv/conv.go)
+- [tempconv/tempconv.go](2.6/tempconv/tempconv.go)
+- [tempconv/conv.go](2.6/tempconv/conv.go)
 
 ### 2.6.1 Imports
 
