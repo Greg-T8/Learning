@@ -1,0 +1,35 @@
+# Audio and video source assets
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.opus
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+
+# Virtual machine and disk images
+*.iso
+*.vhd
+*.vhdx
+*.vmdk
+*.qcow2
+*.ova
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Common generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
